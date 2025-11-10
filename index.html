@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>US Trip | School Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="brand">
+                <div class="logo" aria-hidden="true">US</div>
+                <div class="brand-copy">
+                    <h1 class="site-title">School US Study Tour</h1>
+                    <p class="site-tagline">Explore. Learn. Experience.</p>
+                </div>
+            </div>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="#about">About</a>
+                <a href="#highlights">Highlights</a>
+                <a href="#apply" class="cta-link">Apply</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h2>Join our unforgettable learning journey to the United States</h2>
+                    <p>From Silicon Valley innovations to Smithsonian treasures—gain global perspective, make lifelong
+                        friends, and build confidence while discovering iconic US destinations.</p>
+                    <ul class="hero-points" role="list">
+                        <li>Guided campus visits and STEM workshops</li>
+                        <li>Safe, school-led travel with vetted partners</li>
+                        <li>Scholarship assistance available</li>
+                    </ul>
+                </div>
+
+                <aside class="form-card" id="apply" aria-labelledby="apply-title">
+                    <h3 id="apply-title">Student Application Form</h3>
+                    <form action="index.php" method="post" class="trip-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="student-name">Full Name</label>
+                                <input type="text" id="student-name" name="name" placeholder="e.g., Alex Johnson"
+                                    required>
+                            </div>
+                            <div class="form-field">
+                                <label for="student-age">Age</label>
+                                <input type="number" id="student-age" name="age" min="8" max="20" step="1"
+                                    placeholder="e.g., 15" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="student-gender">Gender</label>
+                                <select id="student-gender" name="gender" required>
+                                    <option value="" disabled selected>Select gender</option>
+                                    <option value="Female">Female</option>
+                                    <option value="Male">Male</option>
+                                    <option value="Non-binary">Non-binary</option>
+                                    <option value="Prefer not to say">Prefer not to say</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <label for="student-email">Email</label>
+                                <input type="email" id="student-email" name="email" placeholder="name@example.com"
+                                    required>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label for="student-phone">Phone</label>
+                            <input type="tel" id="student-phone" name="phone" placeholder="9999999"
+                                pattern="[0-9\s+\-()]{7,}" required>
+                        </div>
+
+
+                        <div class="form-field">
+                            <label for="student-desc">Why do you want to join?</label>
+                            <textarea id="student-desc" name="other" rows="5"
+                                placeholder="Share your interests, goals, or questions..."></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Submit</button>
+                            <button type="reset" class="btn btn-ghost">Reset</button>
+                        </div>
+                    </form>
+                </aside>
+            </div>
+
+            <svg class="wave" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                    d="M0,96L48,80C96,64,192,32,288,58.7C384,85,480,171,576,176C672,181,768,107,864,80C960,53,1056,75,1152,90.7C1248,107,1344,117,1392,122.7L1440,128L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z">
+                </path>
+            </svg>
+        </section>
+
+        <section class="section container" id="about">
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>About the Program</h3>
+                    <p>Our curated itinerary blends academic enrichment with cultural discovery. Students visit renowned
+                        universities, museums, and tech hubs, with reflective sessions led by faculty.</p>
+                </div>
+                <div class="info-card" id="highlights">
+                    <h3>Trip Highlights</h3>
+                    <ul>
+                        <li>University tours (MIT, Stanford, more)</li>
+                        <li>National landmarks: Statue of Liberty, Golden Gate</li>
+                        <li>Hands-on STEM and arts workshops</li>
+                        <li>Community and service learning</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>Safety & Support</h3>
+                    <p>Dedicated chaperones, 24/7 assistance, and comprehensive briefings. We prioritize accessibility
+                        and student well-being throughout the journey.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year">2025</span> School US Study Tour. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
